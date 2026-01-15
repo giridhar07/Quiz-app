@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Quiz App</title>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white w-[90%] max-w-[600px] mt-[100px] m-auto mb-0 rounded-lg p-[30px]">
+        <h1 class="text-3xl font-bold text-center mb-8 text-gray-800">JavaScript Quiz Test</h1>
+        <button id="start-btn" class="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300 mb-6">
+        Start Quiz
+        </button>
+        
+        <div class="hidden" id="quiz-content">
+            <div id="question-container"></div>
+            <div id="result" class="text-center mt-8"></div>
+        </div>
+        <button id="next-btn" class="block mx-auto bg-[#001e4d] text-white font-[500] w-[150px] border-0 p-[10px] mt-[40px] rounded-md cursor-not-allowed opacity-50 hidden">Next</button>     
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
